@@ -1,12 +1,14 @@
+import { HomeLayout } from "@/modules/home/ui/layouts/home-layout";
+
 interface LayoutPorps {
     children: React.ReactNode;
 }
 
 const Layout = ({ children}: LayoutPorps) => {
     return(
-        <div>
+        <HomeLayout>
             {children}
-        </div>
+        </HomeLayout>
     )
 }
 
